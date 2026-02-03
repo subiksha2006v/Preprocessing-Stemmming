@@ -1,0 +1,2 @@
+Original Words : ['studies', 'studying', 'studied', 'easily', 'flying', 'flies', 'cried', 'crying']
+Stemmed Words  : ['studi', 'studi', 'studi', 'easili', 'fli', 'fli', 'cri', 'cri']
